@@ -245,6 +245,26 @@ nav.solid{background:#000000b8;backdrop-filter:blur(14px);padding-block:12px;bor
 .nums>div{padding:28px 20px 8px 0;display:grid;gap:8px;align-content:start}
 .nums>div+div{padding-left:20px;border-left:1px solid var(--line)}
 .big{font:800 clamp(40px,4.6vw,68px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em;white-space:nowrap;font-variant-numeric:tabular-nums}
+/* made in daedyl */
+.made{background:#fff;color:#000;overflow:hidden}
+.made .eyebrow{color:#55554f}
+.made .grey{color:#77776f}
+.made .lede{color:#2a2a27}
+.made h2.mega{font-size:clamp(56px,11vw,190px)}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid #000;margin-top:72px}
+.flow>div{padding:28px 24px 0 0;display:grid;gap:10px;align-content:start}
+.flow>div+div{padding-left:24px;border-left:1px solid #0000001f}
+.flow .n{font:600 12px Inter,sans-serif;letter-spacing:.2em;color:#77776f}
+.flow p{color:#3a3a36}
+.tools{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px;margin-top:80px;padding-top:32px;border-top:1px solid #000}
+.tools ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.tools li{display:flex;justify-content:space-between;gap:16px;padding:14px 24px 14px 0;border-bottom:1px solid #0000001f}
+.tools li b{font:700 18px "Inter Tight",sans-serif;letter-spacing:-.01em}
+.tools li span{color:#55554f;font-size:14px;text-align:right}
+.stamp{display:inline-flex;align-items:center;gap:12px;margin-top:48px;border:2px solid #000;padding:14px 20px;font:700 14px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.stamp:before{content:"";width:10px;height:10px;background:#000;border-radius:50%}
+@media(max-width:980px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.flow>div:nth-child(odd){padding-left:0;border-left:0}.flow>div:nth-child(n+3){margin-top:24px}.tools{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.flow,.tools ul{grid-template-columns:minmax(0,1fr)}.flow>div{padding-left:0!important;border-left:0!important;margin-top:16px}}
 /* gov */
 .gov{background:#f2f2ef;color:#000}
 .gov .eyebrow{color:#55554f}
@@ -319,6 +339,7 @@ footer{padding:72px max(5vw,18px) 32px;border-top:1px solid var(--line);overflow
     <a class="l" href="#technology">Technology</a>
     <a class="l" href="#applications">Applications</a>
     <a class="l" href="#demo">See it think</a>
+    <a class="l" href="#daedyl">Made in Daedyl</a>
     <a class="l" href="#government">Government</a>
     <a class="btn" href="#contact">Get in touch</a>
   </div>
@@ -482,6 +503,37 @@ footer{padding:72px max(5vw,18px) 32px;border-top:1px solid var(--line);overflow
       <button aria-pressed="false" data-m="2"><h3>Energy per answer</h3><small>Against the same model reading from memory.</small></button>
     </div>
     <p class="note" style="margin-top:20px">Concept walkthrough. The integrated device is under development.</p>
+  </div>
+</section>
+
+<section class="band made" id="daedyl" aria-labelledby="made-h">
+  <div class="wrap">
+    <div style="display:grid;gap:28px">
+      <span class="eyebrow">How it was made</span>
+      <h2 id="made-h" class="sp fit mega"><span class="ln">Designed and simulated</span><span class="ln grey">in Daedyl.</span></h2>
+      <p class="lede rv wide" style="font-size:clamp(19px,1.7vw,24px)"><span class="nb">Nothing on this page is an illustration.</span><br><span class="nb">Every chip was built, checked and stress-tested in Daedyl, our AI engineering platform.</span></p>
+    </div>
+    <div class="flow">
+      <div class="rv"><span class="n">01 · Design</span><h3>Model into wiring</h3><p>Daedyl turns the AI model's weights into the chip's wiring and writes the circuit.</p></div>
+      <div class="rv"><span class="n">02 · Build</span><h3>Real chip layout</h3><p>It lays the chip out on an open chip-making process, the same way a design is prepared for a factory.</p></div>
+      <div class="rv"><span class="n">03 · Check</span><h3>Same answer, every time</h3><p>It confirms the finished layout gives the same answer as the model on every test.</p></div>
+      <div class="rv"><span class="n">04 · Stress</span><h3>Simulated radiation</h3><p>It fires simulated particles at the circuits and counts the wrong answers.</p></div>
+      <div class="rv"><span class="n">05 · Heat</span><h3>Heat maps</h3><p>It maps where the chip gets hot on sapphire versus ordinary silicon.</p></div>
+    </div>
+    <div class="tools rv">
+      <div style="display:grid;gap:16px;align-content:start"><h3 style="font-size:28px">Open-source tools, brought together by Daedyl</h3><p class="mute" style="color:#55554f">Daedyl runs proven open engineering tools in one guided flow and keeps a record of every result.</p></div>
+      <ul>
+        <li><b>Yosys</b><span>logic synthesis</span></li>
+        <li><b>OpenROAD and LibreLane</b><span>chip layout</span></li>
+        <li><b>KLayout, Magic and Netgen</b><span>layout checks</span></li>
+        <li><b>Icarus Verilog and Verilator</b><span>logic simulation</span></li>
+        <li><b>ngspice</b><span>radio circuits</span></li>
+        <li><b>Elmer</b><span>heat</span></li>
+        <li><b>Blender</b><span>3D renders</span></li>
+        <li><b>SkyWater SKY130</b><span>open process kit</span></li>
+      </ul>
+    </div>
+    <span class="stamp rv">Simulated in Daedyl. Not yet built in silicon.</span>
   </div>
 </section>
 
