@@ -265,6 +265,20 @@ nav.solid{background:#000000b8;backdrop-filter:blur(14px);padding-block:12px;bor
 .stamp:before{content:"";width:10px;height:10px;background:#000;border-radius:50%}
 @media(max-width:980px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.flow>div:nth-child(odd){padding-left:0;border-left:0}.flow>div:nth-child(n+3){margin-top:24px}.tools{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){.flow,.tools ul{grid-template-columns:minmax(0,1fr)}.flow>div{padding-left:0!important;border-left:0!important;margin-top:16px}}
+/* gallery */
+.gal{background:#000}
+.gtrack{display:grid;grid-auto-flow:column;grid-auto-columns:min(78vw,760px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(5vw,18px) 24px;margin:56px calc(-1*max(5vw,18px)) 0;scrollbar-width:thin;scrollbar-color:#555 #000}
+.gi{margin:0;scroll-snap-align:start;border:1px solid var(--line);background:#050505;display:grid;grid-template-rows:auto 1fr}
+.gi picture{display:block;aspect-ratio:16/10;overflow:hidden;background:#000}
+.gi img{width:100%;height:100%;object-fit:contain;transition:transform 1.2s var(--ease)}
+.gi:hover img{transform:scale(1.04)}
+.gi figcaption{padding:20px 22px;display:grid;gap:8px;font-size:15px;color:#c6c6c1}
+.gi .gk{font:600 12px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#f4f4f2}
+.gi small{color:#8a8a86;font-size:12px}
+.gnav{display:flex;gap:10px;margin-top:8px}
+.gnav button{all:unset;cursor:pointer;width:52px;height:52px;border:1px solid #ffffff55;display:grid;place-items:center;font-size:20px;transition:background .3s,color .3s}
+.gnav button:hover{background:#fff;color:#000}
+.gnav button:focus-visible{outline:2px solid #fff;outline-offset:3px}
 /* gov */
 .gov{background:#f2f2ef;color:#000}
 .gov .eyebrow{color:#55554f}
@@ -524,6 +538,67 @@ footer{padding:72px max(5vw,18px) 32px;border-top:1px solid var(--line);overflow
   </div>
 </section>
 
+<section class="band gal dots" id="gallery" aria-labelledby="gal-h">
+  <div class="wrap">
+    <div style="display:grid;gap:28px">
+      <span class="eyebrow">Straight out of Daedyl</span>
+      <h2 id="gal-h" class="sp fit"><span class="ln">Real layouts. <span class="grey">Real heat maps.</span></span></h2>
+      <div style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap"><p class="lede rv">Every picture below is an export from the three Titanym chip projects in Daedyl, not an illustration.</p><div class="gnav"><button type="button" data-d="-1" aria-label="Previous image">←</button><button type="button" data-d="1" aria-label="Next image">→</button></div></div>
+    </div>
+    <div class="gtrack" id="gtrack" tabindex="0" aria-label="Gallery of Daedyl exports">
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/chip3-ai-layout.webp" type="image/webp"><img src="images/gallery/chip3-ai-layout.jpg" width="900" height="900" loading="lazy" alt="Chip 3, AI chip: the finished layout of the burned-in AI chip. Every weight the AI learned is wiring, not memory. Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">01 · Chip 3, AI chip</span><span>the finished layout of the burned-in AI chip. Every weight the AI learned is wiring, not memory. Simulated in Daedyl.</span></figcaption>
+      </figure>
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/chip3-ai-3d.webp" type="image/webp"><img src="images/gallery/chip3-ai-3d.jpg" width="1280" height="800" loading="lazy" alt="Chip 3, AI chip: 3D view of the same layout, every logic cell in place. Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">02 · Chip 3, AI chip</span><span>3D view of the same layout, every logic cell in place. Simulated in Daedyl.</span></figcaption>
+      </figure>
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/chip3-radiation-burned-in.webp" type="image/webp"><img src="images/gallery/chip3-radiation-burned-in.jpg" width="1280" height="800" loading="lazy" alt="Chip 3, AI chip: where a particle could land. Only the few control flip-flops (green); there is no weight memory to hit. Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">03 · Chip 3, AI chip</span><span>where a particle could land. Only the few control flip-flops (green); there is no weight memory to hit. Simulated in Daedyl.</span></figcaption>
+      </figure>
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/chip3-radiation-memory.webp" type="image/webp"><img src="images/gallery/chip3-radiation-memory.jpg" width="1280" height="800" loading="lazy" alt="Chip 3, comparison: the same AI with its weights in memory. The memory cells (red) cover the die, and each is a target. Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">04 · Chip 3, comparison</span><span>the same AI with its weights in memory. The memory cells (red) cover the die, and each is a target. Simulated in Daedyl.</span></figcaption>
+      </figure>
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/chip3-heat-silicon-vs-sapphire.webp" type="image/webp"><img src="images/gallery/chip3-heat-silicon-vs-sapphire.jpg" width="1600" height="723" loading="lazy" alt="Chip 3, AI chip: heat across the die on ordinary silicon (left) and on sapphire (right). Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">05 · Chip 3, AI chip</span><span>heat across the die on ordinary silicon (left) and on sapphire (right). Simulated in Daedyl.</span></figcaption>
+      </figure>
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/chip1-exploded.webp" type="image/webp"><img src="images/gallery/chip1-exploded.jpg" width="1200" height="750" loading="lazy" alt="Chip 1, rad-hard controller: exploded view of its logic cells and upper wiring layers. Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">06 · Chip 1, rad-hard controller</span><span>exploded view of its logic cells and upper wiring layers. Simulated in Daedyl.</span><small>Notional — based on public NASA patent documents. No license held.</small></figcaption>
+      </figure>
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/chip1-radiation-tmr.webp" type="image/webp"><img src="images/gallery/chip1-radiation-tmr.jpg" width="1200" height="750" loading="lazy" alt="Chip 1, rad-hard controller: every storage cell tripled (green) with a vote (gold), so one particle hit can&#x27;t change the answer. Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">07 · Chip 1, rad-hard controller</span><span>every storage cell tripled (green) with a vote (gold), so one particle hit can&#x27;t change the answer. Simulated in Daedyl.</span><small>Notional — based on public NASA patent documents. No license held.</small></figcaption>
+      </figure>
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/chip1-heat-silicon-vs-sapphire.webp" type="image/webp"><img src="images/gallery/chip1-heat-silicon-vs-sapphire.jpg" width="1600" height="586" loading="lazy" alt="Chip 1, rad-hard controller: power across the die, then its heat on silicon and on sapphire. Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">08 · Chip 1, rad-hard controller</span><span>power across the die, then its heat on silicon and on sapphire. Simulated in Daedyl.</span><small>Notional — based on public NASA patent documents. No license held.</small></figcaption>
+      </figure>
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/chip2-stack-heat.webp" type="image/webp"><img src="images/gallery/chip2-stack-heat.jpg" width="1600" height="1055" loading="lazy" alt="Chip 2, SiGe and GaN on one sapphire wafer: the two faces pulled apart, coloured by heat with the amplifier running. Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">09 · Chip 2, SiGe and GaN on one sapphire wafer</span><span>the two faces pulled apart, coloured by heat with the amplifier running. Simulated in Daedyl.</span><small>Notional — based on public NASA patent documents. No license held.</small></figcaption>
+      </figure>
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/chip2-gan-heat-sapphire.webp" type="image/webp"><img src="images/gallery/chip2-gan-heat-sapphire.jpg" width="1398" height="735" loading="lazy" alt="Chip 2: heat on both faces of the sapphire wafer, GaN amplifier on top, SiGe circuits below. Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">10 · Chip 2</span><span>heat on both faces of the sapphire wafer, GaN amplifier on top, SiGe circuits below. Simulated in Daedyl.</span><small>Notional — based on public NASA patent documents. No license held.</small></figcaption>
+      </figure>
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/combined-die-exploded.webp" type="image/webp"><img src="images/gallery/combined-die-exploded.jpg" width="1600" height="1000" loading="lazy" alt="Combined die: all three chips on one double-sided sapphire die, pulled apart with the heat overlay. Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">11 · Combined die</span><span>all three chips on one double-sided sapphire die, pulled apart with the heat overlay. Simulated in Daedyl.</span><small>Notional — based on public NASA patent documents. No license held.</small></figcaption>
+      </figure>
+      <figure class="gi rv">
+        <picture><source srcset="images/gallery/combined-die-heat.webp" type="image/webp"><img src="images/gallery/combined-die-heat.jpg" width="1398" height="735" loading="lazy" alt="Combined die: heat on both faces at full amplifier power; the logic side stays near 45 °C. Simulated in Daedyl."></picture>
+        <figcaption><span class="gk">12 · Combined die</span><span>heat on both faces at full amplifier power; the logic side stays near 45 °C. Simulated in Daedyl.</span><small>Notional — based on public NASA patent documents. No license held.</small></figcaption>
+      </figure>
+    </div>
+    <p class="note">All images are simulation results from Daedyl. Chip 1, Chip 2 and the combined die are notional, based on public NASA patent documents; no license held. No Titanym chip has been fabricated yet.</p>
+  </div>
+</section>
+
 <section class="band gov" id="government" aria-labelledby="gov-h">
   <div class="wrap">
     <div style="display:grid;gap:28px">
@@ -680,6 +755,8 @@ $$('.moments button').forEach(b=>b.addEventListener('click',()=>{dm=+b.dataset.m
 {const f=$('#cform'),st=$('#sent'),sb=$('#csubmit');f.addEventListener('submit',e=>{e.preventDefault();sb.disabled=true;st.textContent='Sending...';
   fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(r=>{if(r.ok){st.textContent='Message sent. We will be in touch.';f.reset()}else st.textContent='Something went wrong. Please email contact@titanym.com directly.'}).catch(()=>{st.textContent='Something went wrong. Please email contact@titanym.com directly.'}).then(()=>{sb.disabled=false})})}
 
+/* gallery arrows */
+{const t=$('#gtrack');if(t)$$('.gnav button').forEach(b=>b.addEventListener('click',()=>{const c=t.querySelector('.gi');t.scrollBy({left:(+b.dataset.d)*(c?c.offsetWidth+20:600),behavior:reduce?'auto':'smooth'})}))}
 /* pause off-screen videos */
 const vio=new IntersectionObserver(es=>{for(const e of es){const v=e.target;if(v.closest('.reelv')||v.closest('.stage'))continue;if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}},{threshold:.05});
 $$('.card video,.app video').forEach(v=>vio.observe(v));
