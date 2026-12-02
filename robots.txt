@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /blender/
+Disallow: /v2/
 
 Sitemap: https://www.titanym.com/sitemap.xml

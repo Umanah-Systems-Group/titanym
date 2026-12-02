@@ -1,13 +1,15 @@
 # Titanym website
 
-Static marketing site for Titanym Inc., which is developing a two-sided sapphire semiconductor platform that integrates III-nitride RF and SiGe electronics for defense, space and telecommunications.
+Static marketing site for Titanym Inc. (black-and-white design, December 2026)., which is developing a two-sided sapphire semiconductor platform that integrates III-nitride RF and SiGe electronics for defense, space and telecommunications.
 
 ## Files
 
 ```
-index.html          the page
-css/site.css        styles (brand tokens at the top)
-js/site.js          3D wafer builder, hero signal field, before/after diagram, pinned scroll cutaway, entrances, contact form
+index.html          the page (self-contained: styles and scripts inline)
+media/hero-*.mp4    the four hero clips, graded black and white from the renders in media/
+v2/index.html       archive of the previous (navy and gold) site, kept online at /v2/ with noindex, nofollow; robots.txt disallows /v2/
+css/site.css        styles for the archived /v2/ site
+js/site.js          (archived /v2/ site) 3D wafer builder, hero signal field, before/after diagram, pinned scroll cutaway, entrances, contact form
 js/wafer-gl.js      three.js viewer for the Blender wafer: drag to spin 360°, scroll cutaway (falls back to the CSS wafer without WebGL)
 js/vendor/          three.js r170 (MIT) and the GLTF loader, served locally
 images/             Awardable badges, favicon, social card, titanym-wafer.glb (the 3D model)
@@ -43,4 +45,4 @@ The form posts to Formspree (`https://formspree.io/f/xeelnkqj`), form id `contac
 
 ## History
 
-The previous site is preserved on the `legacy-site` branch.
+The first site is preserved on the `legacy-site` branch. The second (navy and gold, 3D wafer) site is served at `/v2/`, hidden from search engines.

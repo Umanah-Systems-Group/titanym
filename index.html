@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Titanym | Two-Sided Sapphire Semiconductor Platform for RF &amp; SiGe Integration</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Titanym | Two-Sided Sapphire Semiconductor Platform for RF &amp; SiGe Integration</title>
   <meta name="description" content="Titanym is developing a two-sided sapphire semiconductor platform that integrates III-nitride RF and SiGe electronics on one wafer, for defense, aerospace and telecommunications.">
-  <meta name="theme-color" content="#080E18">
+  <meta name="theme-color" content="#000000">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Titanym Inc.">
   <link rel="canonical" href="https://www.titanym.com/">
@@ -62,445 +62,589 @@
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css">
-  <script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE defense-grade semiconductor company; hushed, confident, cinematic
+   IDEA a black-and-white film reel and a cleanroom spec sheet
+   PICTURE Titanym's own renders, graded black and white; drawn wafer that comes apart on scroll
+   COLOUR black ground, white ink, greys for structure; gold only in the "Ti" of the wordmark
+   TYPE Inter Tight 800 display, Inter text
+   LAYOUT full-screen video hero, statement bands, sticky scroll cutaway, video cards */
+:root{color-scheme:dark;--bg:#000;--ink:#f4f4f2;--mute:#9a9a96;--line:#262624;--panel:#0a0a09;--gold:#e8a530;--ease:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.035em;line-height:.98;margin:0;text-wrap:balance}
+h1{font-weight:800;font-size:clamp(54px,10.5vw,184px);letter-spacing:-.05em;line-height:.9}
+h2{font-weight:800;font-size:clamp(40px,6.6vw,104px);letter-spacing:-.045em;line-height:.94}
+h3{font-weight:700;font-size:21px;letter-spacing:-.015em;line-height:1.15}
+p{margin:0}
+.grey{color:#9b9b96}
+.mute{color:var(--mute)}
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 12px/1 Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#c9c9c4}
+.eyebrow:before{content:"";width:36px;height:1px;background:currentColor}
+.band{position:relative;padding:clamp(80px,11vw,168px) max(5vw,18px)}
+.wrap{position:relative;max-width:1280px;margin:0 auto}
+.note{font-size:13px;color:#8a8a86}
+.lede{font-size:clamp(17px,1.45vw,21px);color:#c6c6c1;max-width:640px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;height:52px;padding:0 26px;border:1px solid #ffffff66;font:600 15px Inter,sans-serif;text-decoration:none;color:var(--ink);background:none;cursor:pointer;overflow:hidden;isolation:isolate;transition:color .45s var(--ease),border-color .45s}
+.btn:after{content:"";position:absolute;inset:0;background:var(--ink);transform:translateY(101%);transition:transform .45s var(--ease);z-index:-1}
+.btn:hover{color:#000;border-color:var(--ink)}
+.btn:hover:after{transform:none}
+.btn.solid{background:var(--ink);color:#000;border-color:var(--ink)}
+.btn.solid:after{background:#000}
+.btn.solid:hover{color:#fff}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.btn .arw{transition:transform .45s var(--ease)}
+.btn:hover .arw{transform:translateX(4px)}
+/* backgrounds */
+.dots{background-image:radial-gradient(#ffffff1c 1px,transparent 1.2px);background-size:28px 28px}
+.grid{background-image:linear-gradient(#ffffff0c 1px,transparent 1px),linear-gradient(90deg,#ffffff0c 1px,transparent 1px);background-size:96px 96px}
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px max(5vw,18px);transition:background .4s,padding .4s,backdrop-filter .4s}
+nav.solid{background:#000000b8;backdrop-filter:blur(14px);padding-block:12px;border-bottom:1px solid #ffffff14}
+.mark{font:800 26px "Inter Tight",sans-serif;letter-spacing:-.04em;text-decoration:none}
+.mark b{color:var(--gold);font-weight:800}
+.links{display:flex;gap:30px;flex-wrap:wrap;align-items:center;font-size:14px}
+.links a.l{position:relative;text-decoration:none;color:#d8d8d4}
+.links a.l:after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:#fff;transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.links a.l:hover:after{transform:scaleX(1);transform-origin:left}
+.links .btn{height:40px;padding:0 18px}
+/* hero */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;display:grid;align-items:end;background:#000}
+.reelv{position:absolute;inset:0}
+.reelv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);transition:opacity 1.4s ease,transform 7.5s linear;filter:grayscale(1) contrast(1.08)}
+.reelv video.on{opacity:1;transform:scale(1)}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(0deg,#000 0%,#000d 34%,#0006 70%,#0003),linear-gradient(90deg,#000d 0%,#0009 45%,#0000 75%)}
+@media(min-width:981px){.hero h1{margin-right:200px}}
+.hero h1{text-shadow:0 2px 40px #000a}.hero h1 .grey{color:#c9c9c4}.hero .lede{color:#e2e2dd}
+.hero .scan{position:absolute;inset:0;pointer-events:none;opacity:.5;background:repeating-linear-gradient(0deg,#0000 0 3px,#00000033 3px 4px)}
+.hero .copy{position:relative;padding:0 max(5vw,18px) clamp(56px,9vh,110px);max-width:1440px;width:100%;margin:0 auto;display:grid;gap:28px}
+.chapters{position:absolute;right:max(5vw,18px);top:50%;transform:translateY(-50%);display:grid;gap:18px;z-index:2}
+.chapters button{all:unset;cursor:pointer;display:grid;grid-template-columns:28px auto;align-items:center;gap:12px;font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ffffff66;transition:color .4s}
+.chapters button i{display:block;height:1px;background:#ffffff33;position:relative;overflow:hidden}
+.chapters button i span{position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+.chapters button.on{color:#fff}
+.chapters button:focus-visible{outline:1px solid #fff;outline-offset:6px}
+.counter{font:600 12px Inter,sans-serif;letter-spacing:.2em;color:#ffffffaa}
+.scrollcue{position:absolute;left:50%;bottom:22px;width:1px;height:46px;background:#ffffff26;overflow:hidden}
+.scrollcue:after{content:"";position:absolute;left:0;right:0;height:40%;background:#fff;animation:cue 2.2s var(--ease) infinite}
+@keyframes cue{0%{top:-40%}100%{top:100%}}
+/* split text */
+.sp .w{display:inline-block;overflow:hidden;vertical-align:top;padding:.04em .09em .16em .02em;margin:-.04em -.09em -.16em -.02em}
+.fit .ln{display:block;white-space:nowrap;width:max-content;max-width:none}
+.award .fit .ln{margin-inline:auto}
+.nb{white-space:nowrap}.lede.wide{max-width:none}
+@media(max-width:900px){.nb{white-space:normal}.lede.wide br{display:none}}
+.sp .w>span{display:inline-block;transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.sp.in .w>span{transform:none}
+.rv{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+/* awardable statement */
+.award{background:#f2f2ef;color:#000;text-align:center;overflow:hidden}
+.award .eyebrow{justify-content:center;color:#55554f}
+.award .eyebrow:after{content:"";width:36px;height:1px;background:currentColor}
+.award h2{font-size:clamp(48px,9vw,150px)}
+.award .grey{color:#77776f}
+.award p.lede{color:#3a3a36;margin:0 auto}
+.badges{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-top:56px}
+.badge{display:grid;gap:14px;justify-items:center;width:220px}
+.badge .tile{width:200px;height:200px;background:#fff;display:grid;place-items:center;border:1px solid #0000001a;box-shadow:0 30px 60px -30px #0004;transition:transform .7s var(--ease),box-shadow .7s}
+.badge:hover .tile{transform:translateY(-8px) rotate(-1.5deg);box-shadow:0 40px 70px -30px #0006}
+.badge img{width:160px;height:160px;object-fit:contain}
+.badge b{font:700 16px/1.25 "Inter Tight",sans-serif}
+.award .ring{position:absolute;left:50%;top:50%;width:1400px;height:1400px;margin:-700px 0 0 -700px;border-radius:50%;border:1px solid #0000000f;pointer-events:none}
+.award .ring.r2{width:1000px;height:1000px;margin:-500px 0 0 -500px}
+/* problem */
+.toggle{display:inline-flex;border:1px solid #ffffff33;padding:4px;gap:4px;position:relative}
+.toggle button{all:unset;cursor:pointer;position:relative;z-index:1;padding:10px 20px;font:600 14px Inter,sans-serif;color:#cfcfca;transition:color .4s}
+.toggle button[aria-pressed=true]{color:#000}
+.toggle .pill{position:absolute;top:4px;bottom:4px;left:4px;background:#fff;transition:left .55s var(--ease),width .55s var(--ease)}
+.toggle button:focus-visible{outline:1px solid #fff;outline-offset:2px}
+.stage{position:relative;aspect-ratio:2/1;background:#000;border:1px solid var(--line);overflow:hidden;margin-top:28px}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1);opacity:0;transition:opacity .5s}
+.stage video.on{opacity:1}
+.stage .cap{position:absolute;left:24px;right:24px;bottom:18px;display:flex;justify-content:space-between;gap:12px;font-size:14px;color:#d0d0cb;flex-wrap:wrap}
+.tag{position:absolute;display:flex;align-items:center;gap:10px;font:600 11px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#fff;opacity:0;transition:opacity .6s .2s}
+.tag:before{content:"";width:60px;height:1px;background:#ffffff88}
+.stage.with .tag{opacity:1}
+.pts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);margin-top:56px}
+.pts>div{padding:28px 24px 0 0;display:grid;gap:10px;align-content:start}
+.pts>div+div{padding-left:24px;border-left:1px solid var(--line)}
+.pts .n{font:600 12px Inter,sans-serif;letter-spacing:.2em;color:#6e6e6a}
+/* technology sticky */
+.tech{position:relative;height:520vh;background:var(--panel)}
+.tech .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);align-items:center;gap:4vw;padding:0 max(5vw,18px)}
+.tech .txt{display:grid;gap:28px;max-width:640px;position:relative;z-index:2}
+.tech .steps{position:relative;min-height:170px}
+.tech .step{position:absolute;inset:0;display:grid;gap:12px;align-content:start;opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .7s var(--ease)}
+.tech .step.on{opacity:1;transform:none}
+.tech .bars{display:flex;gap:8px}
+.tech .bars i{width:34px;height:2px;background:#ffffff26;transition:background .4s,width .4s}
+.tech .bars i.on{background:#fff;width:56px}
+.tech .vis{position:relative;height:100%}
+.tech canvas{position:absolute;inset:0;width:100%;height:100%}
+.tech .dial{position:absolute;left:50%;top:50%;width:min(92vh,58vw);height:min(92vh,58vw);transform:translate(-50%,-50%);pointer-events:none}
+.tech .dial svg{width:100%;height:100%;animation:spin 90s linear infinite}
+.tech .dial svg.b{position:absolute;inset:12%;width:76%;height:76%;animation-duration:140s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tech .hud{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);display:flex;align-items:center;gap:16px;border:1px solid #ffffff22;padding:12px 20px;font:600 11px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;background:#000a;white-space:nowrap}
+.tech .hud i{display:block;width:110px;height:1px;background:#ffffff26;position:relative}
+.tech .hud i span{position:absolute;inset:0;background:#fff;transform-origin:left}
+.tech .lbl{position:absolute;font:700 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#fff;display:flex;align-items:center;gap:0;transition:opacity .4s;white-space:nowrap;transform:translateY(-50%)}
+.tech .lbl em{font-style:normal;background:#000;border:1px solid #ffffffb0;padding:8px 12px}
+.tech .lbl:before{content:"";width:40px;height:1px;background:#fff}
+/* marquee */
+.marq{background:#f2f2ef;color:#000;overflow:hidden;padding:26px 0;border-block:1px solid #000}
+.marq .track{display:flex;width:max-content;animation:marq 38s linear infinite}
+.marq span{font:800 clamp(26px,3vw,40px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em;padding:0 30px;display:flex;align-items:center;gap:60px;white-space:nowrap}
+.marq span:after{content:"";width:10px;height:10px;background:#000;transform:rotate(45deg)}
+.marq.rev{background:#000;color:#f2f2ef;border-color:#ffffff22}
+.marq.rev .track{animation-direction:reverse;animation-duration:46s}
+.marq.rev span:after{background:#f2f2ef}
+@keyframes marq{to{transform:translateX(-50%)}}
+/* why cards */
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin-top:64px}
+.card{position:relative;grid-column:span 2;border:1px solid var(--line);background:#050505;overflow:hidden;display:grid;grid-template-rows:auto 1fr;transition:border-color .5s}
+.card:nth-child(4),.card:nth-child(5){grid-column:span 3}
+.card .media{position:relative;aspect-ratio:2/1;overflow:hidden;background:#000}
+.card video{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1) brightness(.85);transform:scale(1.04);transition:transform 1.2s var(--ease),filter .6s}
+.card:hover video{transform:scale(1.12);filter:grayscale(1) contrast(1.15) brightness(1)}
+.card:hover{border-color:#ffffff55}
+.card .body{padding:24px;display:grid;gap:10px;align-content:start}
+.card .n{font:600 12px Inter,sans-serif;letter-spacing:.2em;color:#6e6e6a}
+.coda{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end;margin-top:72px;padding-top:32px;border-top:1px solid var(--line)}
+.coda h3{font-size:clamp(26px,3vw,40px);letter-spacing:-.03em}
+/* apps */
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:64px}
+.app{position:relative;min-height:520px;overflow:hidden;border:1px solid var(--line);display:grid;align-content:end}
+.app video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.12) brightness(.7);transform:scale(1.06);transition:transform 1.6s var(--ease),filter .8s}
+.app:hover video{transform:scale(1);filter:grayscale(1) contrast(1.15) brightness(.9)}
+.app:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000 8%,#000b 40%,#0000 75%)}
+.app .body{position:relative;z-index:1;padding:32px;display:grid;gap:12px}
+.app .k{font:600 11px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#bdbdb8}
+.app h3{font-size:clamp(28px,2.8vw,40px);letter-spacing:-.035em}
+.app .chips{font-size:13px;color:#9a9a96}
+/* demo */
+.demo{position:relative;aspect-ratio:16/8;background:#050505;border:1px solid var(--line);overflow:hidden}
+.demo canvas{position:absolute;inset:0;width:100%;height:100%}
+.demo .cap{position:absolute;left:24px;bottom:18px;right:24px;display:flex;justify-content:space-between;gap:12px;font-size:14px;color:#cfcfcb;flex-wrap:wrap}
+.moments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:28px}
+.moments button{all:unset;cursor:pointer;padding:20px 20px 0 0;display:grid;gap:6px;position:relative}
+.moments button:before{content:"";position:absolute;left:0;right:20px;top:-1px;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.moments button+button{padding-left:20px}
+.moments button+button:before{left:20px}
+.moments button[aria-pressed=true]:before{transform:scaleX(1)}
+.moments button:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+.moments small{color:var(--mute);font-size:14px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);margin-top:72px}
+.nums>div{padding:28px 20px 8px 0;display:grid;gap:8px;align-content:start}
+.nums>div+div{padding-left:20px;border-left:1px solid var(--line)}
+.big{font:800 clamp(40px,4.6vw,68px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em;white-space:nowrap;font-variant-numeric:tabular-nums}
+/* gov */
+.gov{background:#f2f2ef;color:#000}
+.gov .eyebrow{color:#55554f}
+.gov .mute,.gov .note{color:#55554f}
+.gov .grey{color:#77776f}
+.gov .btn{border-color:#000;color:#000}
+.gov .btn:after{background:#000}
+.gov .btn:hover{color:#fff}
+.govgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:64px}
+.govcard{background:#fff;border:1px solid #0000001a;padding:36px;display:grid;gap:16px;align-content:start;transition:transform .7s var(--ease),box-shadow .7s}
+.govcard:hover{transform:translateY(-6px);box-shadow:0 40px 70px -40px #0005}
+.govcard img{width:96px;height:96px;object-fit:contain}
+.govcard a{font-weight:600}
+.who{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px;margin-top:72px;padding-top:32px;border-top:1px solid #000}
+.who ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.who li{padding:16px 0;border-bottom:1px solid #0000001f;font:600 18px "Inter Tight",sans-serif;letter-spacing:-.01em;display:flex;justify-content:space-between;padding-right:24px}
+/* contact */
+.contact{overflow:hidden}
+.contact .glow{position:absolute;left:50%;top:0;width:1100px;height:700px;margin-left:-550px;background:radial-gradient(closest-side,#ffffff12,#0000);pointer-events:none}
+.cgrid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(40px,6vw,96px);align-items:start}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.f{display:grid;gap:6px;padding:18px 0;border-bottom:1px solid #ffffff2a;position:relative}
+.f.full{grid-column:1/-1}
+.f label{font:600 11px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8a8a86}
+.f input,.f select,.f textarea{all:unset;font:500 18px Inter,sans-serif;color:var(--ink);width:100%}
+.f select{appearance:none;cursor:pointer}
+.f select option{background:#000}
+.f textarea{min-height:84px}
+.f:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.f:focus-within:after{transform:scaleX(1)}
+.sent{grid-column:1/-1;font-size:14px;color:#bdbdb8;min-height:20px;margin-top:10px}
+footer{padding:72px max(5vw,18px) 32px;border-top:1px solid var(--line);overflow:hidden}
+.wordmark{font:900 clamp(96px,24vw,400px)/.78 "Inter Tight",sans-serif;letter-spacing:-.065em;margin:56px 0 28px;white-space:nowrap}
+.wordmark b{color:var(--gold)}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.foot nav{position:static;padding:0;display:flex;gap:24px;background:none}
+.foot nav a{text-decoration:none}
+.cursor{position:fixed;left:0;top:0;width:340px;height:340px;margin:-170px 0 0 -170px;border-radius:50%;background:radial-gradient(closest-side,#ffffff0d,#0000);pointer-events:none;z-index:1;mix-blend-mode:screen}
+@media(max-width:980px){
+  .tech .pin{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;padding-top:96px;align-items:start}
+  .tech .vis{min-height:52vh}
+  .tech .lbl{display:none}
+  .cards{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.card,.card:nth-child(4),.card:nth-child(5){grid-column:span 1}.card:nth-child(5){grid-column:1/-1}
+  .apps{grid-template-columns:minmax(0,1fr)}.app{min-height:440px}
+  .pts,.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.pts>div:nth-child(3),.nums>div:nth-child(3){padding-left:0;border-left:0}.pts>div:nth-child(n+3),.nums>div:nth-child(n+3){margin-top:24px}
+  .cgrid,.who{grid-template-columns:minmax(0,1fr)}
+  .chapters{display:none}
+  .links a.l{display:none}
+}
+@media(max-width:620px){
+  .cards,.govgrid,.moments,form,.who ul{grid-template-columns:minmax(0,1fr)}.card:nth-child(5){grid-column:auto}
+  .pts,.nums{grid-template-columns:minmax(0,1fr)}.pts>div+div,.nums>div+div{padding-left:0;border-left:0;margin-top:16px}
+  .moments button+button{padding-left:0}.moments button+button:before{left:0}
+  .stage{aspect-ratio:4/3}.tag{display:none}
+  .badge{width:160px}.badge .tile{width:150px;height:150px}.badge img{width:120px;height:120px}
+  .tech .hud i{display:none}
+  .app .body{padding:22px}
+  .govcard{padding:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  .sp .w>span,.rv{transform:none!important;opacity:1!important;transition:none}
+  .reelv video{transition:opacity .2s;transform:none}
+  .marq .track,.tech .dial svg,.scrollcue:after{animation:none}
+}
+</style>
 </head>
 <body>
-
-<a class="skip" href="#main">Skip to content</a>
-<div class="progress" aria-hidden="true"><span id="progress"></span></div>
-
-<header class="bar" id="bar">
-  <div class="bar-inner">
-    <a href="#top" class="wordmark" aria-label="Titanym home"><span class="ti">Ti</span>tanym</a>
-    <nav class="bar-nav" aria-label="Main">
-      <a href="#technology">Technology</a>
-      <a href="#applications">Applications</a>
-      <a href="#government">Government</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a href="https://www.linkedin.com/company/titanym" class="bar-li" target="_blank" rel="noopener" aria-label="Titanym on LinkedIn"><svg class="li-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm6.5 0h3.8v1.5h.06c.53-1 1.83-1.9 3.77-1.9 4.03 0 4.77 2.5 4.77 5.8v5.6h-4v-5c0-1.2-.02-2.75-1.7-2.75-1.7 0-1.95 1.3-1.95 2.65v5.1h-4z"/></svg></a>
-    <a href="#contact" class="btn btn-amber bar-cta">Get in touch</a>
-    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
-      <span></span><span></span>
-    </button>
+<div class="cursor" aria-hidden="true"></div>
+<nav id="nav">
+  <a class="mark" href="#top" aria-label="Titanym home"><b>Ti</b>tanym</a>
+  <div class="links">
+    <a class="l" href="#technology">Technology</a>
+    <a class="l" href="#applications">Applications</a>
+    <a class="l" href="#demo">See it think</a>
+    <a class="l" href="#government">Government</a>
+    <a class="btn" href="#contact">Get in touch</a>
   </div>
-  <nav class="menu" id="menu" aria-label="Mobile">
-    <a href="#technology">Technology</a>
-    <a href="#applications">Applications</a>
-    <a href="#government">Government &amp; Partnerships</a>
-    <a href="#contact">Contact</a>
-    <a href="https://www.linkedin.com/company/titanym" target="_blank" rel="noopener">LinkedIn</a>
-  </nav>
+</nav>
+
+<header class="hero" id="top">
+  <div class="reelv" aria-label="Black-and-white footage of Titanym's two-sided sapphire chip: crystal lattice, assembly, the layered stack, a satellite in orbit">
+    <video muted playsinline preload="auto" src="media/hero-crystal.mp4"></video>
+    <video muted playsinline preload="auto" src="media/hero-assembly.mp4"></video>
+    <video muted playsinline preload="auto" src="media/hero-two-faces.mp4"></video>
+    <video muted playsinline preload="auto" src="media/hero-orbit.mp4"></video>
+  </div>
+  <div class="shade"></div><div class="scan"></div>
+  <div class="chapters" role="group" aria-label="Hero footage">
+    <button class="on" data-i="0"><i><span></span></i>Crystal</button>
+    <button data-i="1"><i><span></span></i>Assembly</button>
+    <button data-i="2"><i><span></span></i>Two faces</button>
+    <button data-i="3"><i><span></span></i>Orbit</button>
+  </div>
+  <div class="copy">
+    <span class="eyebrow">Two-sided sapphire semiconductor platform</span>
+    <h1 class="sp fit"><span class="ln">Where silicon ends.</span><span class="ln grey">Titanym begins.</span></h1>
+    <p class="lede rv">One sapphire wafer. III-nitride RF on one face, silicon-germanium compute on the other. Built for defense, space and energy, where ordinary chips stop working.</p>
+    <div class="row rv"><a class="btn solid" href="#technology">See the cutaway <span class="arw">→</span></a><a class="btn" href="#government">Government and partnerships</a></div>
+    <span class="counter" id="counter">01 / 04</span>
+  </div>
+  <div class="scrollcue" aria-hidden="true"></div>
 </header>
 
-<main id="main">
+<section class="band award" id="awardable" aria-labelledby="award-h">
+  <div class="ring"></div><div class="ring r2"></div>
+  <div class="wrap" style="display:grid;gap:28px">
+    <span class="eyebrow">Defense innovation marketplaces</span>
+    <h2 id="award-h" class="sp fit"><span class="ln">Assessed as Awardable.</span><span class="ln grey">Twice.</span></h2>
+    <p class="lede rv">Titanym was assessed as Awardable in two separate defense innovation marketplaces: DARPA's ERIS Marketplace and the CDAO Tradewinds Solutions Marketplace.</p>
+    <div class="badges">
+      <div class="badge rv"><div class="tile"><img src="images/badge-tradewinds-awardable.png" alt="CDAO Tradewinds Awardable badge"></div><b>CDAO Tradewinds<br>Solutions Marketplace</b></div>
+      <div class="badge rv"><div class="tile"><img src="images/badge-eris-awardable.png" alt="DARPA ERIS Marketplace Awardable badge"></div><b>DARPA ERIS<br>Marketplace</b></div>
+    </div>
+    <p class="note rv" style="color:#6a6a64;max-width:640px;margin:16px auto 0">Awardable status does not constitute a government contract, funding commitment, endorsement, or guarantee of an award.</p>
+  </div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero" id="top" aria-labelledby="hero-h">
-    <canvas id="field" class="hero-field" aria-hidden="true"></canvas>
-    <div class="hero-inner wrap">
-      <div class="hero-copy">
-        <p class="eyebrow" data-rise>Two-sided sapphire semiconductor platform</p>
-        <h1 class="hero-h" id="hero-h" data-split><span class="ln">Where silicon ends.</span> <span class="ln amber">Titanym begins.</span></h1>
-        <p class="hero-sub" data-rise>We are developing one wafer architecture that brings III-nitride RF electronics and silicon-germanium compute together on opposite faces of a single sapphire substrate, for defense, space and telecommunications.</p>
-        <div class="hero-actions" data-rise>
-          <a href="#technology" class="btn btn-amber">See the cutaway</a>
-          <a href="#government" class="btn btn-line">Government &amp; Partnerships</a>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <div class="gl-view" id="hero-gl" data-src="images/titanym-wafer.glb" role="img" aria-label="3D model of the Titanym wafer: III-nitride RF on top, sapphire in the middle, SiGe electronics below. Drag to rotate."></div>
-        <div class="wafer3d" id="hero-wafer" aria-hidden="true">
-          <div class="w-stage">
-            <div class="w-layer w-sige" data-slices="7"></div>
-            <div class="w-layer w-sapph" data-slices="10"></div>
-            <div class="w-layer w-rf" data-slices="6">
-              <div class="w-rings"><i></i><i></i><i></i></div>
-            </div>
-          </div>
-          <div class="w-shadow"></div>
-        </div>
-        <p class="drag-hint" aria-hidden="true"><span class="drag-icon"></span>Drag to spin 360&deg;</p>
-        <ul class="hero-legend" aria-hidden="true">
-          <li><b class="sw sw-rf"></b>III-nitride RF</li>
-          <li><b class="sw sw-sa"></b>Sapphire</li>
-          <li><b class="sw sw-si"></b>SiGe electronics</li>
-        </ul>
+<section class="band dots" id="problem" aria-labelledby="problem-h">
+  <div class="wrap">
+    <div style="display:grid;gap:28px">
+      <span class="eyebrow">The problem</span>
+      <h2 id="problem-h" class="sp fit"><span class="ln">Built apart.</span><span class="ln grey">Wired together later.</span></h2>
+      <p class="lede rv">Radar, electronic warfare, satellite links and telecom networks all pair high-frequency RF electronics with ever more digital processing. The two need different materials, fabrication and thermal conditions, so today they are made separately and joined through packages, interposers and boards.</p>
+    </div>
+    <div class="rv" style="margin-top:56px">
+      <div class="toggle" role="group" aria-label="Compare"><span class="pill"></span><button aria-pressed="false" data-v="today">Today</button><button aria-pressed="true" data-v="with">With Titanym</button></div>
+      <div class="stage with" id="stage">
+        <video muted playsinline loop autoplay data-v="today" src="media/problem-today.mp4"></video>
+        <video muted playsinline data-v="build" src="media/problem-assemble.mp4"></video>
+        <video muted playsinline data-v="unbuild" src="media/problem-assemble-rev.mp4"></video>
+        <video class="on" muted playsinline loop autoplay data-v="with" src="media/problem-titanym.mp4"></video>
+        <span class="tag" style="right:6%;top:39%">III-nitride RF</span>
+        <span class="tag" style="right:6%;top:52%">One sapphire wafer</span>
+        <span class="tag" style="right:6%;top:66%">SiGe electronics</span>
+        <div class="cap"><span id="stageCap">Both faces of one sapphire wafer, joined by short paths through it.</span><span>Conceptual</span></div>
       </div>
     </div>
-    <a href="#awardable" class="scroll-cue" aria-label="Scroll to content"><span></span></a>
-  </section>
-
-  <!-- AWARDABLE STRIP -->
-  <section class="awardable" id="awardable" aria-labelledby="award-h">
-    <div class="wrap award-inner">
-      <p class="eyebrow award-eyebrow" data-rise>Defense innovation marketplaces</p>
-      <h2 id="award-h" class="award-h" data-split><span class="ln">Assessed as Awardable.</span> <span class="ln award-twice">Twice.</span></h2>
-      <p class="award-lead" data-rise><span class="ln-s">Titanym was assessed as Awardable in two separate defense innovation marketplaces:</span> <span class="ln-s">DARPA&rsquo;s ERIS Marketplace and the CDAO Tradewinds Solutions Marketplace.</span></p>
-      <div class="award-badges" data-reveal>
-        <a class="award-badge" href="https://www.tradewindai.com" target="_blank" rel="noopener">
-          <span class="badge-tile"><img src="images/badge-tradewinds-awardable.png" width="640" height="640" alt="Awardable badge, Chief Digital and Artificial Intelligence Office Tradewinds Solutions Marketplace"></span>
-          <span class="award-name">CDAO Tradewinds<br>Solutions Marketplace</span>
-        </a>
-        <a class="award-badge" href="https://www.darpaconnect.us/eris" target="_blank" rel="noopener">
-          <span class="badge-tile"><img src="images/badge-eris-awardable.png" width="592" height="594" alt="Awardable badge, ERIS Marketplace"></span>
-          <span class="award-name">DARPA ERIS<br>Marketplace</span>
-        </a>
-      </div>
-      <p class="fine award-fine">Awardable status does not constitute a government contract, funding commitment, endorsement, or guarantee of an award.</p>
-    </div>
-  </section>
-
-  <!-- PROBLEM -->
-  <section class="problem" id="problem" aria-labelledby="problem-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow" data-rise>The problem</p>
-        <h2 id="problem-h" data-split><span class="ln">Built apart.</span> <span class="ln">Wired together later.</span></h2>
-        <p class="sec-lead" data-rise>Radar, electronic warfare, satellite links and telecom networks all pair high-frequency RF electronics with ever more digital processing. The two need different materials, fabrication and thermal conditions, so today they are made separately and joined through packages, interposers and boards.</p>
-      </div>
-
-      <figure class="compare" id="compare-fig" data-mode="today" data-reveal>
-        <div class="compare-switch" role="group" aria-label="Compare architectures">
-          <button type="button" data-mode="today" aria-pressed="true">Today</button>
-          <button type="button" data-mode="titanym" aria-pressed="false">With Titanym</button>
-          <span class="switch-thumb" aria-hidden="true"></span>
-        </div>
-        <div class="cmp-stage" id="compare" role="img" aria-labelledby="cmp-desc">
-          <span class="sr" id="cmp-desc">From separate packages to one wafer. Today an RF chip and a compute chip sit in separate packages, joined by long traces through an interposer and a board. With Titanym the two sit on opposite faces of one sapphire wafer, joined by short paths through it.</span>
-          <video class="cmp-v v-today is-on" poster="media/problem-today.jpg" muted loop playsinline autoplay preload="auto"><source src="media/problem-today.mp4" type="video/mp4"><source src="media/problem-today.webm" type="video/webm"></video>
-          <video class="cmp-v v-fwd" muted playsinline preload="auto"><source src="media/problem-assemble.mp4" type="video/mp4"><source src="media/problem-assemble.webm" type="video/webm"></video>
-          <video class="cmp-v v-rev" muted playsinline preload="auto"><source src="media/problem-assemble-rev.mp4" type="video/mp4"><source src="media/problem-assemble-rev.webm" type="video/webm"></video>
-          <video class="cmp-v v-ti" poster="media/problem-titanym.jpg" muted loop playsinline preload="auto"><source src="media/problem-titanym.mp4" type="video/mp4"><source src="media/problem-titanym.webm" type="video/webm"></video>
-          <div class="cmp-tags today-only" aria-hidden="true">
-            <span class="c-tag up" style="--x:27%;--y:49.5%"><i></i><b>GaN RF chip</b></span>
-            <span class="c-tag up" style="--x:72.9%;--y:51%"><i></i><b>SiGe compute chip</b></span>
-            <span class="c-tag down" style="--x:25.6%;--y:67%"><i></i><b>RF package</b></span>
-            <span class="c-tag down" style="--x:74.4%;--y:67%"><i></i><b>Compute package</b></span>
-            <span class="c-tag down c-int" style="--x:50%;--y:62.5%"><i></i><b>Interposer</b></span>
-            <span class="c-tag down hide-s" style="--x:9.5%;--y:80.5%"><i></i><b>Board</b></span>
-          </div>
-          <div class="cmp-tags ti-only" aria-hidden="true">
-            <span class="c-tag right" style="--x:65.5%;--y:36%;--to:84%"><i></i><b>III-nitride RF</b></span>
-            <span class="c-tag right sapph" style="--x:76.5%;--y:52%;--to:84%"><i></i><b>One sapphire wafer</b></span>
-            <span class="c-tag right" style="--x:65.5%;--y:69.5%;--to:84%"><i></i><b>SiGe electronics</b></span>
-          </div>
-        </div>
-        <figcaption class="compare-cap">
-          <span class="cap-today">Separate dies, separate packages, long paths in between.</span>
-          <span class="cap-ti">Both faces of one sapphire wafer, joined by short paths through it. Conceptual.</span>
-        </figcaption>
-      </figure>
-
-      <ul class="costs" id="costs">
-        <li data-reveal><span class="cost-n">01</span><h3>Signal paths</h3><p>Distance and interfaces between the RF front end and the processing electronics.</p></li>
-        <li data-reveal><span class="cost-n">02</span><h3>Power and heat</h3><p>Very different electrical and thermal demands inside one system.</p></li>
-        <li data-reveal><span class="cost-n">03</span><h3>Size and complexity</h3><p>More packaging, routing and integration hardware.</p></li>
-        <li data-reveal><span class="cost-n">04</span><h3>Manufacturing</h3><p>Separate fabrication and qualification flows to coordinate.</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- TECHNOLOGY: pinned cutaway -->
-  <section class="tech" id="technology" aria-labelledby="tech-h">
-    <div class="tech-pin">
-      <div class="tech-bg" aria-hidden="true">
-        <div class="tech-grid-bg"></div>
-        <svg class="tech-rings" viewBox="0 0 800 800">
-          <circle class="tr tr1" cx="400" cy="400" r="380"/>
-          <circle class="tr tr2" cx="400" cy="400" r="300"/>
-          <circle class="tr tr3" cx="400" cy="400" r="220"/>
-          <g class="tr-ticks"></g>
-        </svg>
-        <span class="tech-mark tm1">Fig. 02 &middot; Exploded cutaway</span>
-        <span class="tech-mark tm3">Drag to rotate &middot; scroll to separate</span>
-        <span class="tech-mark tm4">Section A&ndash;A</span>
-      </div>
-      <div class="wrap tech-grid">
-        <div class="tech-copy">
-          <p class="eyebrow">The technology</p>
-          <h2 id="tech-h" class="tech-h"><span class="ln">Two sides.</span> <span class="ln sapph">One sapphire wafer.</span></h2>
-          <ol class="steps" id="steps">
-            <li class="step is-on" data-layer="all">
-              <h3>Three layers, one platform</h3>
-              <p>RF on top, sapphire at the core, electronics below. Keep scrolling to take the wafer apart.</p>
-            </li>
-            <li class="step" data-layer="rf">
-              <h3>The top face: power at frequency</h3>
-              <p>Gallium-nitride-family devices for high-power, high-frequency work: the RF front ends of radar, electronic warfare and communications systems.</p>
-            </li>
-            <li class="step" data-layer="sapphire">
-              <h3>The core: one crystal, two jobs</h3>
-              <p>Single-crystal sapphire is an electrical insulator by nature. It gives both device layers a common foundation while keeping them electrically separate, and it is an established substrate for III-nitride growth.</p>
-            </li>
-            <li class="step" data-layer="sige">
-              <h3>The bottom face: processing</h3>
-              <p>Single-crystal silicon-germanium for high-performance electronic and processing functions, grown on the opposite face of the same wafer.</p>
-            </li>
-            <li class="step" data-layer="int">
-              <h3>The paths between</h3>
-              <p>Inter-side signaling, isolation, thermal paths and RF and compute coexistence, designed and validated together as one architecture. The integrated device is under development.</p>
-            </li>
-          </ol>
-          <div class="step-dots" id="step-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i></div>
-        </div>
-        <div class="tech-visual">
-          <div class="gl-view big" id="cut-gl" role="img" aria-label="Exploded 3D view of the Titanym wafer layers. Drag to rotate."></div>
-          <div class="wafer3d big" id="cut-wafer" data-layer="all" aria-hidden="true">
-            <div class="w-stage">
-              <div class="w-layer w-sige" data-slices="7" data-tag="sige"></div>
-              <div class="w-layer w-sapph" data-slices="10" data-tag="sapphire">
-              </div>
-              <div class="w-layer w-rf" data-slices="6" data-tag="rf">
-                <div class="w-rings"><i></i><i></i><i></i></div>
-              </div>
-            </div>
-            <div class="w-shadow"></div>
-          </div>
-          <span class="w-tag" data-for="rf"><b><span class="t-full">III-nitride RF</span><span class="t-short">III-N RF</span></b></span>
-          <span class="w-tag" data-for="sapphire"><b><span class="t-full">Sapphire substrate</span><span class="t-short">Sapphire</span></b></span>
-          <span class="w-tag" data-for="sige"><b><span class="t-full">SiGe electronics</span><span class="t-short">SiGe</span></b></span>
-        </div>
-      </div>
-      <div class="tech-cue" aria-hidden="true">
-        <span class="tech-cue-mouse"><i></i></span>
-        <span class="tech-cue-text">Scroll to take the wafer apart</span>
-        <span class="tech-cue-bar"><i></i></span>
-        <span class="tech-cue-n" id="tech-cue-n">01 / 05</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- TICKER -->
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-track">
-      <span>Radar front ends</span><span>Electronic warfare</span><span>Wireless infrastructure</span><span>SATCOM</span><span>Microwave links</span><span>Payload processing</span><span>RF sensing</span><span>High-reliability modules</span>
-      <span>Radar front ends</span><span>Electronic warfare</span><span>Wireless infrastructure</span><span>SATCOM</span><span>Microwave links</span><span>Payload processing</span><span>RF sensing</span><span>High-reliability modules</span>
+    <div class="pts">
+      <div class="rv"><span class="n">01</span><h3>Signal paths</h3><p class="mute">Distance and interfaces between the RF front end and the processing electronics.</p></div>
+      <div class="rv"><span class="n">02</span><h3>Power and heat</h3><p class="mute">Very different electrical and thermal demands inside one system.</p></div>
+      <div class="rv"><span class="n">03</span><h3>Size and complexity</h3><p class="mute">More packaging, routing and integration hardware.</p></div>
+      <div class="rv"><span class="n">04</span><h3>Manufacturing</h3><p class="mute">Separate fabrication and qualification flows to coordinate.</p></div>
     </div>
   </div>
+</section>
 
-  <!-- WHY -->
-  <section class="why" id="why" aria-labelledby="why-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow" data-rise>Why Titanym</p>
-        <h2 id="why-h" data-split>Integration at the wafer.</h2>
-        <p class="sec-lead sec-lead-wide" data-rise><span class="ln-s">Heterogeneous systems usually meet at the package.</span> <span class="ln-s">Titanym moves the meeting point down to the wafer itself.</span></p>
+<section class="tech grid" id="technology" aria-labelledby="tech-h">
+  <div class="pin">
+    <div class="txt">
+      <span class="eyebrow">The technology</span>
+      <h2 id="tech-h" class="sp fit" style="font-size:clamp(40px,5.4vw,84px)"><span class="ln">Two sides.</span><span class="ln grey">One sapphire wafer.</span></h2>
+      <div class="steps">
+        <div class="step on"><h3>Three layers, one platform</h3><p class="mute">RF on top, sapphire at the core, electronics below. Keep scrolling to take the wafer apart.</p></div>
+        <div class="step"><h3>The top face: power at frequency</h3><p class="mute">Gallium-nitride-family devices for high-power, high-frequency work: the RF front ends of radar, electronic warfare and communications systems.</p></div>
+        <div class="step"><h3>The core: one crystal, two jobs</h3><p class="mute">Single-crystal sapphire is an electrical insulator by nature. It gives both device layers a common foundation while keeping them electrically separate.</p></div>
+        <div class="step"><h3>The bottom face: processing</h3><p class="mute">Single-crystal silicon-germanium for high-performance electronic and processing functions, grown on the opposite face of the same wafer.</p></div>
+        <div class="step"><h3>The paths between</h3><p class="mute">Inter-side signaling, isolation, thermal paths and RF and compute coexistence, designed and validated together as one architecture. The integrated device is under development.</p></div>
       </div>
-      <div class="why-grid">
-        <article class="why-card" data-reveal>
-          <video class="card-v" data-lazy poster="media/why-closer.jpg" muted loop playsinline preload="none" aria-hidden="true"><source data-src="media/why-closer.mp4" type="video/mp4"><source data-src="media/why-closer.webm" type="video/webm"></video>
-          <h3>RF and compute, closer</h3>
-          <p>Front end and processor normally sit on separate dies, packages and often boards. A shared wafer lets suitable designs place selected processing right behind the RF electronics.</p>
-        </article>
-        <article class="why-card" data-reveal>
-          <video class="card-v" data-lazy poster="media/why-isolation.jpg" muted loop playsinline preload="none" aria-hidden="true"><source data-src="media/why-isolation.mp4" type="video/mp4"><source data-src="media/why-isolation.webm" type="video/webm"></video>
-          <h3>Isolation in the material</h3>
-          <p>Sapphire insulates the two device layers by nature, rather than by added packaging, and it is a substrate the III-nitride industry already knows well.</p>
-        </article>
-        <article class="why-card" data-reveal>
-          <video class="card-v" data-lazy poster="media/why-interfaces.jpg" muted loop playsinline preload="none" aria-hidden="true"><source data-src="media/why-interfaces.mp4" type="video/mp4"><source data-src="media/why-interfaces.webm" type="video/webm"></video>
-          <h3>Interfaces by design</h3>
-          <p>The signal, power and control paths between the two faces are designed and validated as part of the architecture, not bolted on afterwards.</p>
-        </article>
-        <article class="why-card" data-reveal>
-          <video class="card-v" data-lazy poster="media/why-heat.jpg" muted loop playsinline preload="none" aria-hidden="true"><source data-src="media/why-heat.mp4" type="video/mp4"><source data-src="media/why-heat.webm" type="video/webm"></video>
-          <h3>Heat and reliability first</h3>
-          <p>Power RF runs hot and precision electronics do not like heat. Thermal flow and long-term reliability are treated as primary design constraints from the start.</p>
-        </article>
-        <article class="why-card why-wide" data-reveal>
-          <video class="card-v" data-lazy poster="media/why-lattice.jpg" muted loop playsinline preload="none" aria-hidden="true"><source data-src="media/why-lattice.mp4" type="video/mp4"><source data-src="media/why-lattice.webm" type="video/webm"></video>
-          <div>
-            <h3>A proven materials base</h3>
-            <p>Single-crystal silicon-germanium has been grown directly on sapphire at 450&ndash;500&nbsp;&deg;C in published research and characterized by X-ray diffraction, AFM and TEM. Titanym builds from that foundation; the integrated RF and compute platform is under development.</p>
-          </div>
-        </article>
-      </div>
-      <p class="why-close" data-reveal><span class="ln-s">Not a replacement for every process.</span> <span class="ln-s amber">A new integration path where conventional approaches force costly tradeoffs.</span></p>
+      <div class="bars" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
     </div>
-  </section>
-
-  <!-- APPLICATIONS -->
-  <section class="apps" id="applications" aria-labelledby="apps-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow" data-rise>Applications</p>
-        <h2 id="apps-h" data-split>Built for mission systems.</h2>
+    <div class="vis">
+      <div class="dial" aria-hidden="true">
+        <svg viewBox="-100 -100 200 200" class="a" id="dialA"></svg>
+        <svg viewBox="-100 -100 200 200" class="b" id="dialB"></svg>
       </div>
-      <div class="app-grid">
-        <article class="app" data-reveal>
-          <div class="scene s-radar" aria-hidden="true">
-            <video class="card-v" data-lazy poster="media/app-radar.jpg" muted loop playsinline preload="none" aria-hidden="true"><source data-src="media/app-radar.mp4" type="video/mp4"><source data-src="media/app-radar.webm" type="video/webm"></video>
-          </div>
-          <div class="app-body">
-            <p class="app-tag">Defense first</p>
-            <h3>Radar &amp; electronic warfare</h3>
-            <p>Radar and electronic warfare combine demanding RF front ends with signal processing and control. Titanym is targeting ways to bring selected processing closer to the high-frequency electronics through a common-substrate architecture.</p>
-            <p class="areas">Radar front ends &middot; RF sensing &middot; Electronic warfare electronics &middot; Signal-processing subsystems</p>
-          </div>
-        </article>
-        <article class="app" data-reveal>
-          <div class="scene s-tel" aria-hidden="true">
-            <video class="card-v" data-lazy poster="media/app-telecom.jpg" muted loop playsinline preload="none" aria-hidden="true"><source data-src="media/app-telecom.mp4" type="video/mp4"><source data-src="media/app-telecom.webm" type="video/webm"></video>
-          </div>
-          <div class="app-body">
-            <p class="app-tag">Commercial &amp; dual-use</p>
-            <h3>Telecommunications</h3>
-            <p>Modern networks depend on RF hardware and digital processing working together. Titanym&rsquo;s architecture opens new approaches to high-frequency communications electronics where integration, heat and packaging complexity matter.</p>
-            <p class="areas">Wireless infrastructure &middot; Microwave and high-frequency links &middot; Telecom RF electronics &middot; Communications processing</p>
-          </div>
-        </article>
-        <article class="app" data-reveal>
-          <div class="scene s-space" aria-hidden="true">
-            <video class="card-v" data-lazy poster="media/app-space.jpg" muted loop playsinline preload="none" aria-hidden="true"><source data-src="media/app-space.mp4" type="video/mp4"><source data-src="media/app-space.webm" type="video/webm"></video>
-          </div>
-          <div class="app-body">
-            <p class="app-tag">SATCOM &amp; payloads</p>
-            <h3>Space</h3>
-            <p>Spacecraft and satellite links demand tight control of power, heat, mass and reliability. Titanym is pursuing an integration architecture for future RF and computing payload electronics, subject to each mission&rsquo;s qualification requirements.</p>
-            <p class="areas">SATCOM electronics &middot; Payload signal processing &middot; Spaceborne RF subsystems</p>
-          </div>
-        </article>
-        <article class="app" data-reveal>
-          <div class="scene s-rug" aria-hidden="true">
-            <video class="card-v" data-lazy poster="media/app-rugged.jpg" muted loop playsinline preload="none" aria-hidden="true"><source data-src="media/app-rugged.mp4" type="video/mp4"><source data-src="media/app-rugged.webm" type="video/webm"></video>
-          </div>
-          <div class="app-body">
-            <p class="app-tag">Mission-critical</p>
-            <h3>Rugged &amp; high-reliability</h3>
-            <p>Selected aerospace, industrial and high-reliability systems may gain from closer integration of RF and electronic functions. We evaluate these by customer requirements and demonstrated device capability.</p>
-            <p class="areas">Harsh-environment sensing &middot; Specialized electronic modules &middot; High-reliability systems</p>
-          </div>
-        </article>
-      </div>
+      <canvas id="waferCv" role="img" aria-label="A sapphire wafer that separates into three layers as you scroll: III-nitride RF on top, sapphire in the middle, SiGe electronics below"></canvas>
+      <span class="lbl" id="l0"><em>III-nitride RF</em></span>
+      <span class="lbl" id="l1"><em>Sapphire substrate</em></span>
+      <span class="lbl" id="l2"><em>SiGe electronics</em></span>
     </div>
-  </section>
+    <div class="hud" aria-hidden="true"><span>Scroll to take the wafer apart</span><i><span id="hudBar"></span></i><span id="hudN">01 / 05</span></div>
+  </div>
+</section>
 
-  <!-- GOVERNMENT -->
-  <section class="gov" id="government" aria-labelledby="gov-h">
-    <div class="wrap">
-      <div class="sec-head gov-head">
-        <p class="eyebrow" data-rise>Government &amp; Partnerships</p>
-        <h2 id="gov-h" data-split>Awardable. Twice.</h2>
-        <p class="sec-lead" data-rise><span class="ln-s">Titanym&rsquo;s solutions were assessed as Awardable in two separate defense marketplaces.</span> <span class="ln-s">Authorized government buyers can review them and open acquisition discussions.</span></p>
-      </div>
-      <div class="gov-grid">
-        <article class="gov-card" data-reveal>
-          <a class="gov-badge" href="https://www.tradewindai.com" target="_blank" rel="noopener" aria-label="Tradewinds Solutions Marketplace (opens tradewindai.com)">
-            <img src="images/badge-tradewinds-awardable.png" width="640" height="640" loading="lazy" alt="Awardable badge, CDAO Tradewinds Solutions Marketplace">
-          </a>
-          <div>
-            <h3 class="gov-name">CDAO Tradewinds Solutions Marketplace</h3>
-            <p>Awardable through the Department of Defense Chief Digital and Artificial Intelligence Office&rsquo;s Tradewinds Solutions Marketplace, where authorized government buyers review assessed solutions and consider procurement pathways.</p>
-            <a class="t-link" href="https://www.tradewindai.com" target="_blank" rel="noopener">tradewindai.com</a>
-            <p class="fine">Viewing the submission requires a government login.</p>
-          </div>
-        </article>
-        <article class="gov-card" data-reveal>
-          <a class="gov-badge" href="https://www.darpaconnect.us/eris" target="_blank" rel="noopener" aria-label="ERIS Marketplace (opens darpaconnect.us)">
-            <img src="images/badge-eris-awardable.png" width="592" height="594" loading="lazy" alt="Awardable badge, ERIS Marketplace">
-          </a>
-          <div>
-            <h3 class="gov-name">DARPA ERIS Marketplace</h3>
-            <p>Awardable in the Defense Advanced Research Projects Agency&rsquo;s Expedited Research Innovation System (ERIS) Marketplace after a competitive technical assessment of the submitted solution.</p>
-            <a class="t-link" href="https://www.darpaconnect.us/eris" target="_blank" rel="noopener">darpaconnect.us/eris</a>
-            <p class="fine">Viewing marketplace materials requires an authorized government account.</p>
-          </div>
-        </article>
-      </div>
-      <div class="partners-row" data-reveal>
-        <h3>Who we work with</h3>
-        <ul class="partners">
-          <li>Government program offices</li>
-          <li>Defense primes and system integrators</li>
-          <li>Semiconductor manufacturing partners</li>
-          <li>Technical collaborators</li>
-          <li>Strategic commercial partners</li>
-        </ul>
-        <a href="#contact" class="btn btn-amber">Discuss a partnership</a>
-      </div>
-      <p class="fine gov-fine">Assessment as Awardable does not constitute a government contract, funding commitment, endorsement, sole-source authorization, or guarantee of an award. The two marketplaces assessed Titanym separately; neither is a joint certification.</p>
-    </div>
-  </section>
+<div class="marq" aria-label="Markets: radar front ends, electronic warfare, wireless infrastructure, SATCOM, microwave links, payload processing, RF sensing, high-reliability modules">
+  <div class="track" aria-hidden="true">
+    <span>Radar front ends</span><span>Electronic warfare</span><span>Wireless infrastructure</span><span>SATCOM</span><span>Microwave links</span><span>Payload processing</span><span>RF sensing</span><span>High-reliability modules</span>
+    <span>Radar front ends</span><span>Electronic warfare</span><span>Wireless infrastructure</span><span>SATCOM</span><span>Microwave links</span><span>Payload processing</span><span>RF sensing</span><span>High-reliability modules</span>
+  </div>
+</div>
 
-  <!-- CONTACT -->
-  <section class="contact" id="contact" aria-labelledby="contact-h">
-    <svg class="contact-waves" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true">
-      <path class="cw cw1" d="M0 300 C240 220 480 380 720 300 C960 220 1200 380 1440 300 C1680 220 1920 380 2160 300 C2400 220 2640 380 2880 300"/>
-      <path class="cw cw2" d="M0 340 C240 260 480 420 720 340 C960 260 1200 420 1440 340 C1680 260 1920 420 2160 340 C2400 260 2640 420 2880 340"/>
-      <path class="cw cw3" d="M0 380 C240 300 480 460 720 380 C960 300 1200 460 1440 380 C1680 300 1920 460 2160 380 C2400 300 2640 460 2880 380"/>
-    </svg>
-    <div class="wrap contact-grid">
-      <div class="contact-copy">
-        <p class="eyebrow" data-rise>Contact</p>
-        <h2 id="contact-h" data-split><span class="ln">Let&rsquo;s talk about</span> <span class="ln">what&rsquo;s next.</span></h2>
-        <p class="sec-lead" data-rise>We welcome conversations with government customers, defense and communications companies, semiconductor manufacturers and technical partners exploring advanced RF and compute integration.</p>
-        <a class="mail" href="mailto:contact@titanym.com" data-rise>contact@titanym.com</a>
-        <a class="li-link" href="https://www.linkedin.com/company/titanym" target="_blank" rel="noopener" data-rise><svg class="li-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm6.5 0h3.8v1.5h.06c.53-1 1.83-1.9 3.77-1.9 4.03 0 4.77 2.5 4.77 5.8v5.6h-4v-5c0-1.2-.02-2.75-1.7-2.75-1.7 0-1.95 1.3-1.95 2.65v5.1h-4z"/></svg>Follow Titanym on LinkedIn</a>
-      </div>
-      <form class="form" action="https://formspree.io/f/xeelnkqj" method="POST" id="contact-form" data-reveal>
-        <label class="field">
-          <span>Name</span>
-          <input type="text" id="c-name" name="name" autocomplete="name" required>
-        </label>
-        <label class="field">
-          <span>Organization</span>
-          <input type="text" id="c-org" name="organization" autocomplete="organization" required>
-        </label>
-        <label class="field">
-          <span>Area of interest</span>
-          <select id="c-type" name="type">
-            <option value="">Select one</option>
-            <option>Government / Defense</option>
-            <option>Telecommunications</option>
-            <option>Space / SATCOM</option>
-            <option>Semiconductor Manufacturing</option>
-            <option>Technical Collaboration</option>
-            <option>Strategic Partnership</option>
-            <option>Other</option>
-          </select>
-        </label>
-        <label class="field">
-          <span>Work email</span>
-          <input type="email" id="c-email" name="email" autocomplete="email" required>
-        </label>
-        <label class="field field-msg">
-          <span>Message</span>
-          <textarea id="c-msg" name="message" rows="4" required></textarea>
-        </label>
-        <button type="submit" class="btn btn-amber submit" id="contact-submit">Send message</button>
-        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
-
-</main>
-
-<footer class="foot">
+<section class="band dots" id="why" aria-labelledby="why-h">
   <div class="wrap">
-    <div class="foot-top">
-      <p>Where silicon ends. Titanym begins.</p>
-      <nav aria-label="Footer">
-        <a href="#technology">Technology</a>
-        <a href="#applications">Applications</a>
-        <a href="#government">Government</a>
-        <a href="#contact">Contact</a>
-        <a href="https://www.linkedin.com/company/titanym" target="_blank" rel="noopener">LinkedIn</a>
-      </nav>
+    <div style="display:grid;gap:28px">
+      <span class="eyebrow">Why Titanym</span>
+      <h2 id="why-h" class="sp fit"><span class="ln">Integration <span class="grey">at the wafer.</span></span></h2>
+      <p class="lede rv wide"><span class="nb">Heterogeneous systems usually meet at the package.</span><br><span class="nb">Titanym moves the meeting point down to the wafer itself.</span></p>
     </div>
-    <p class="foot-word" aria-hidden="true"><span class="ti">Ti</span>tanym</p>
-    <div class="foot-meta">
-      <p>Defense &middot; Aerospace &middot; Telecom</p>
-      <p>&copy; 2026 Titanym Inc. All rights reserved.</p>
+    <div class="cards">
+      <article class="card rv"><div class="media"><video muted playsinline loop autoplay src="media/why-closer.mp4"></video></div><div class="body"><span class="n">01</span><h3>RF and compute, closer</h3><p class="mute">A shared wafer lets suitable designs place selected processing right behind the RF electronics.</p></div></article>
+      <article class="card rv"><div class="media"><video muted playsinline loop autoplay src="media/why-isolation.mp4"></video></div><div class="body"><span class="n">02</span><h3>Isolation in the material</h3><p class="mute">Sapphire insulates the two device layers by nature, rather than by added packaging.</p></div></article>
+      <article class="card rv"><div class="media"><video muted playsinline loop autoplay src="media/why-interfaces.mp4"></video></div><div class="body"><span class="n">03</span><h3>Interfaces by design</h3><p class="mute">Signal, power and control paths between the two faces are designed in, not bolted on afterwards.</p></div></article>
+      <article class="card rv"><div class="media"><video muted playsinline loop autoplay src="media/why-heat.mp4"></video></div><div class="body"><span class="n">04</span><h3>Heat and reliability first</h3><p class="mute">Power RF runs hot and precision electronics do not like heat. Thermal flow and long-term reliability are primary design constraints from the start.</p></div></article>
+      <article class="card rv"><div class="media"><video muted playsinline loop autoplay src="media/why-lattice.mp4"></video></div><div class="body"><span class="n">05</span><h3>A proven materials base</h3><p class="mute">Single-crystal silicon-germanium has been grown directly on sapphire at 450 to 500 °C in published research. Titanym builds from that foundation; the integrated platform is under development.</p></div></article>
     </div>
+    <div class="coda rv"><h3>Not a replacement for every process.<br><span class="grey">A new integration path where conventional approaches force costly tradeoffs.</span></h3></div>
+  </div>
+</section>
+
+<section class="band" id="applications" aria-labelledby="apps-h" style="padding-top:0">
+  <div class="wrap">
+    <div style="display:grid;gap:28px">
+      <span class="eyebrow">Applications</span>
+      <h2 id="apps-h" class="sp fit"><span class="ln">Built for <span class="grey">mission systems.</span></span></h2>
+    </div>
+    <div class="apps">
+      <article class="app rv"><video muted playsinline loop autoplay src="media/app-radar.mp4"></video><div class="body"><span class="k">Defense first</span><h3>Radar and electronic warfare</h3><p class="mute">Bring selected processing closer to the high-frequency electronics through a common-substrate architecture.</p><span class="chips">Radar front ends · RF sensing · EW electronics · Signal processing</span></div></article>
+      <article class="app rv"><video muted playsinline loop autoplay src="media/app-space.mp4"></video><div class="body"><span class="k">SATCOM and payloads</span><h3>Space</h3><p class="mute">Tight control of power, heat, mass and reliability for future RF and computing payload electronics, subject to each mission's qualification.</p><span class="chips">SATCOM electronics · Payload processing · Spaceborne RF</span></div></article>
+      <article class="app rv"><video muted playsinline loop autoplay src="media/app-telecom.mp4"></video><div class="body"><span class="k">Commercial and dual-use</span><h3>Telecommunications</h3><p class="mute">New approaches to high-frequency communications electronics where integration, heat and packaging complexity matter.</p><span class="chips">Wireless infrastructure · Microwave links · Comms processing</span></div></article>
+      <article class="app rv"><video muted playsinline loop autoplay src="media/app-rugged.mp4"></video><div class="body"><span class="k">Mission-critical</span><h3>Rugged and high-reliability</h3><p class="mute">Aerospace, industrial and energy systems that gain from closer integration of RF and electronic functions.</p><span class="chips">Harsh-environment sensing · Specialized modules · High-reliability systems</span></div></article>
+    </div>
+  </div>
+</section>
+
+<div class="marq rev" aria-hidden="true">
+  <div class="track">
+    <span>Where silicon ends</span><span>Titanym begins</span><span>Two sides</span><span>One sapphire wafer</span><span>Where silicon ends</span><span>Titanym begins</span><span>Two sides</span><span>One sapphire wafer</span>
+    <span>Where silicon ends</span><span>Titanym begins</span><span>Two sides</span><span>One sapphire wafer</span><span>Where silicon ends</span><span>Titanym begins</span><span>Two sides</span><span>One sapphire wafer</span>
+  </div>
+</div>
+
+<section class="band grid" id="demo" aria-labelledby="demo-h" style="background-color:var(--panel)">
+  <div class="wrap">
+    <div style="display:grid;gap:28px">
+      <span class="eyebrow">See it think</span>
+      <h2 id="demo-h" class="sp fit"><span class="ln">AI burned into <span class="grey">the wiring.</span></span></h2>
+      <p class="lede rv">A small AI model built into the chip itself, so radiation has no stored weights to corrupt. Watch it next to a conventional chip that keeps its model in memory.</p>
+    </div>
+    <div class="demo rv" style="margin-top:56px"><canvas id="demoCv" aria-label="Demo walkthrough preview"></canvas>
+      <div class="cap"><span id="demoCap">Fire a particle: the memory chip starts answering wrong. Titanym keeps answering right.</span><span>Concept</span></div>
+    </div>
+    <div class="moments" role="group" aria-label="Demo moments">
+      <button aria-pressed="true" data-m="0"><h3>Fire a particle</h3><small>A simulated radiation strike, side by side.</small></button>
+      <button aria-pressed="false" data-m="1"><h3>Update in orbit</h3><small>A signed update is taken. A tampered one is refused.</small></button>
+      <button aria-pressed="false" data-m="2"><h3>Energy per answer</h3><small>Against the same model reading from memory.</small></button>
+    </div>
+    <p class="note" style="margin-top:20px">Concept walkthrough. The integrated device is under development.</p>
+  </div>
+</section>
+
+<section class="band gov" id="government" aria-labelledby="gov-h">
+  <div class="wrap">
+    <div style="display:grid;gap:28px">
+      <span class="eyebrow">Government and partnerships</span>
+      <h2 id="gov-h" class="sp fit"><span class="ln">Awardable. <span class="grey">Twice.</span></span></h2>
+      <p class="lede rv" style="color:#3a3a36">Titanym's solutions were assessed as Awardable in two separate defense marketplaces. Authorized government buyers can review them and open acquisition discussions.</p>
+    </div>
+    <div class="govgrid">
+      <div class="govcard rv"><img src="images/badge-tradewinds-awardable.png" alt=""><h3>CDAO Tradewinds Solutions Marketplace</h3><p class="mute">Awardable through the Department of Defense Chief Digital and Artificial Intelligence Office's Tradewinds Solutions Marketplace, where authorized government buyers review assessed solutions and consider procurement pathways.</p><a href="https://www.tradewindai.com">tradewindai.com</a><p class="note">Viewing the submission requires a government login.</p></div>
+      <div class="govcard rv"><img src="images/badge-eris-awardable.png" alt=""><h3>DARPA ERIS Marketplace</h3><p class="mute">Awardable in the Defense Advanced Research Projects Agency's Expedited Research Innovation System (ERIS) Marketplace after a competitive technical assessment of the submitted solution.</p><a href="https://www.darpaconnect.us/eris">darpaconnect.us/eris</a><p class="note">Viewing marketplace materials requires an authorized government account.</p></div>
+    </div>
+    <div class="who rv">
+      <div style="display:grid;gap:20px;align-content:start"><h3 style="font-size:28px">Who we work with</h3><div class="row"><a class="btn" href="#contact">Discuss a partnership <span class="arw">→</span></a></div></div>
+      <ul><li>Government program offices<span>↗</span></li><li>Defense primes and system integrators<span>↗</span></li><li>Semiconductor manufacturing partners<span>↗</span></li><li>Technical collaborators<span>↗</span></li><li>Strategic commercial partners<span>↗</span></li></ul>
+    </div>
+    <p class="note" style="margin-top:40px">Assessment as Awardable does not constitute a government contract, funding commitment, endorsement, sole-source authorization, or guarantee of an award. The two marketplaces assessed Titanym separately; neither is a joint certification.</p>
+  </div>
+</section>
+
+<section class="band contact dots" id="contact" aria-labelledby="contact-h">
+  <div class="glow"></div>
+  <div class="wrap cgrid">
+    <div style="display:grid;gap:28px">
+      <span class="eyebrow">Contact</span>
+      <h2 id="contact-h" class="sp fit"><span class="ln">Let's talk about</span><span class="ln grey">what's next.</span></h2>
+      <p class="lede rv">Government customers, defense and communications companies, semiconductor manufacturers and technical partners exploring advanced RF and compute integration.</p>
+      <div class="rv" style="display:grid;gap:8px"><a href="mailto:contact@titanym.com" style="font:700 clamp(22px,2.2vw,30px) 'Inter Tight',sans-serif;letter-spacing:-.02em;text-decoration:none">contact@titanym.com</a><a class="mute" href="https://www.linkedin.com/company/titanym" target="_blank" rel="noopener" style="text-decoration:none">Follow Titanym on LinkedIn ↗</a></div>
+    </div>
+    <form class="rv" id="cform" action="https://formspree.io/f/xeelnkqj" method="POST">
+      <div class="f"><label for="fn">Name</label><input id="fn" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="fo">Organization</label><input id="fo" name="organization" autocomplete="organization" required></div>
+      <div class="f"><label for="fa">Area of interest</label><select id="fa" name="type"><option value="">Select one</option><option>Government / Defense</option><option>Telecommunications</option><option>Space / SATCOM</option><option>Semiconductor Manufacturing</option><option>Technical Collaboration</option><option>Strategic Partnership</option><option>Other</option></select></div>
+      <div class="f"><label for="fe">Work email</label><input id="fe" name="email" type="email" autocomplete="email" required></div>
+      <div class="f full"><label for="fm">Message</label><textarea id="fm" name="message" required></textarea></div>
+      <div style="grid-column:1/-1;margin-top:28px"><button class="btn solid" type="submit" id="csubmit">Send message <span class="arw">→</span></button></div>
+      <p class="sent" id="sent" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot"><span>Where silicon ends. Titanym begins.</span><nav aria-label="Footer"><a href="#technology">Technology</a><a href="#applications">Applications</a><a href="#government">Government</a><a href="#contact">Contact</a></nav></div>
+    <div class="wordmark" aria-hidden="true"><b>Ti</b>tanym</div>
+    <div class="foot"><span>Defense · Space · Energy · Telecom</span><span>© 2026 Titanym Inc. All rights reserved.</span></div>
   </div>
 </footer>
 
-<script src="js/site.js" defer></script>
-<script type="importmap">{ "imports": { "three": "./js/vendor/three.module.min.js" } }</script>
-<script type="module" src="js/wafer-gl.js"></script>
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+
+/* split headings into words */
+for(const h of $$('.sp')){const walk=n=>{for(const c of [...n.childNodes]){if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.append(t);return}const w=document.createElement('span');w.className='w';const i=document.createElement('span');i.textContent=t;w.append(i);f.append(w)});c.replaceWith(f)}else if(c.nodeType===1&&c.tagName!=='BR')walk(c)}};walk(h);
+  $$.call?0:0;[...h.querySelectorAll('.w>span')].forEach((s,k)=>s.style.transitionDelay=(k*70)+'ms')}
+
+/* fit each headline line on one line */
+const fitAll=()=>{for(const h of $$('.fit')){h.style.fontSize='';const max=parseFloat(getComputedStyle(h).fontSize),avail=h.clientWidth;let w=0;for(const l of h.querySelectorAll('.ln'))w=Math.max(w,l.scrollWidth);if(w>avail)h.style.fontSize=(max*avail/w*.97)+'px'}};
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+$$('.sp,.rv').forEach((el,k)=>{if(el.classList.contains('rv')){const sib=[...el.parentElement.children].filter(x=>x.classList.contains('rv'));el.style.transitionDelay=(sib.indexOf(el)*90)+'ms'}io.observe(el)});
+
+/* count up */
+const cio=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){cio.unobserve(e.target);const el=e.target,to=+el.dataset.count,dec=+(el.dataset.dec||0);if(reduce||!to)return;const t0=performance.now();const step=t=>{const p=Math.min(1,(t-t0)/1600),v=to*(1-Math.pow(1-p,3));el.textContent=v.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}},{threshold:.6});
+$$('[data-count]').forEach(e=>cio.observe(e));
+
+fitAll();addEventListener('resize',fitAll);document.fonts&&document.fonts.ready.then(fitAll);
+/* nav */
+const nav=$('#nav');const onScroll=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* soft cursor light */
+const cur=$('.cursor');if(!reduce&&matchMedia('(pointer:fine)').matches){let x=0,y=0,tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY},{passive:true});const lp=()=>{x+=(tx-x)*.12;y+=(ty-y)*.12;cur.style.transform=`translate(${x}px,${y}px)`;requestAnimationFrame(lp)};lp()}else cur.remove();
+
+/* hero reel: 4 clips, crossfade */
+const vids=$$('.reelv video'),chs=$$('.chapters button'),counter=$('#counter');let cur_i=-1,raf=0;
+const play=i=>{cur_i=i;vids.forEach((v,k)=>{if(k===i){v.currentTime=0;v.play().catch(()=>{});v.classList.add('on')}else v.classList.remove('on')});
+  chs.forEach((c,k)=>c.classList.toggle('on',k===i));counter.textContent=String(i+1).padStart(2,'0')+' / 04'};
+vids.forEach((v,k)=>v.addEventListener('ended',()=>{if(k===cur_i)play((k+1)%vids.length)}));
+const prog=()=>{const v=vids[cur_i];chs.forEach((c,k)=>{const s=c.querySelector('span');s.style.transform=`scaleX(${k===cur_i&&v&&v.duration?v.currentTime/v.duration:0})`});raf=requestAnimationFrame(prog)};
+chs.forEach(c=>c.addEventListener('click',()=>play(+c.dataset.i)));
+play(0);prog();
+/* hero parallax */
+const reel=$('.reelv'),hcopy=$('.hero .copy');addEventListener('scroll',()=>{if(reduce)return;const y=scrollY;if(y<innerHeight){reel.style.transform=`translateY(${y*.35}px)`;hcopy.style.transform=`translateY(${y*.15}px)`;hcopy.style.opacity=String(1-y/innerHeight*1.2)}},{passive:true});
+
+/* problem toggle */
+const stage=$('#stage'),sv=v=>stage.querySelector(`video[data-v="${v}"]`),pill=$('.toggle .pill'),tbs=$$('.toggle button'),stageCap=$('#stageCap');
+const caps={today:'Separate dies, separate packages, long paths in between.',with:'Both faces of one sapphire wafer, joined by short paths through it.'};
+const pillTo=b=>{pill.style.left=b.offsetLeft+'px';pill.style.width=b.offsetWidth+'px'};
+const show=v=>{for(const x of stage.querySelectorAll('video'))x.classList.toggle('on',x===v)};
+let mode='with';
+tbs.forEach(b=>b.addEventListener('click',()=>{const m=b.dataset.v;if(m===mode)return;mode=m;tbs.forEach(o=>o.setAttribute('aria-pressed',o===b?'true':'false'));pillTo(b);stageCap.textContent=caps[m];stage.classList.remove('with');
+  const tr=sv(m==='with'?'build':'unbuild');tr.currentTime=0;show(tr);tr.play().catch(()=>{});
+  tr.onended=()=>{const end=sv(m);end.currentTime=0;end.play().catch(()=>{});show(end);if(m==='with')stage.classList.add('with')};
+  if(reduce){tr.onended()}}));
+requestAnimationFrame(()=>pillTo($('.toggle button[aria-pressed=true]')));addEventListener('resize',()=>pillTo($('.toggle button[aria-pressed=true]')));
+
+/* dial rings */
+const ticks=(el,n,r,long)=>{let s=`<circle r="${r}" fill="none" stroke="#ffffff14"/>`;for(let i=0;i<n;i++){const a=i/n*Math.PI*2,l=i%long===0?6:2.5,c=Math.cos(a),si=Math.sin(a);s+=`<line x1="${c*(r+1)}" y1="${si*(r+1)}" x2="${c*(r+1+l)}" y2="${si*(r+1+l)}" stroke="#ffffff${i%long===0?'66':'26'}" stroke-width=".35"/>`}el.innerHTML=s};
+ticks($('#dialA'),120,88,10);ticks($('#dialB'),72,90,6);
+
+/* technology: wafer separates with scroll */
+const tech=$('#technology'),wc=$('#waferCv'),wx=wc.getContext('2d'),steps=$$('.tech .step'),bars=$$('.tech .bars i'),hudBar=$('#hudBar'),hudN=$('#hudN'),lbls=[$('#l0'),$('#l1'),$('#l2')];
+let WW=0,WH=0,tp=0,spin=0;
+const wfit=()=>{const r=wc.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);WW=r.width;WH=r.height;wc.width=WW*d;wc.height=WH*d;wx.setTransform(d,0,0,d,0,0)};
+new ResizeObserver(wfit).observe(wc);wfit();
+const disc=(cx,cy,rx,ry,th,top,side,grid,glow,hl)=>{
+  wx.fillStyle=side;wx.beginPath();wx.ellipse(cx,cy,rx,ry,0,0,Math.PI);wx.lineTo(cx-rx,cy-th);wx.ellipse(cx,cy-th,rx,ry,0,Math.PI,0,true);wx.closePath();wx.fill();
+  wx.strokeStyle='#ffffff40';wx.lineWidth=1;wx.beginPath();wx.ellipse(cx,cy,rx,ry,0,0,Math.PI);wx.stroke();
+  wx.save();wx.beginPath();wx.ellipse(cx,cy-th,rx,ry,0,0,Math.PI*2);wx.fillStyle=top;wx.fill();wx.clip();
+  if(grid){const n=14;for(let i=-n;i<=n;i++)for(let j=-n;j<=n;j++){const u=i/n,v=j/n;if(u*u+v*v>.86)continue;const a=spin,x=u*Math.cos(a)-v*Math.sin(a),y=u*Math.sin(a)+v*Math.cos(a);const px=cx+x*rx,py=cy-th+y*ry;const s=rx/n*.78;const sweep=Math.max(0,Math.cos(Math.atan2(y,x)-spin*3));const g=Math.floor(grid+sweep*120);wx.strokeStyle=`rgba(${g},${g},${g},.9)`;wx.lineWidth=.8;wx.strokeRect(px-s/2,py-s*ry/rx/2,s,s*ry/rx)}}
+  if(glow){const gr=wx.createRadialGradient(cx-rx*.3,cy-th-ry*.4,0,cx,cy-th,rx);gr.addColorStop(0,'#ffffff40');gr.addColorStop(1,'#ffffff00');wx.fillStyle=gr;wx.fillRect(cx-rx,cy-th-ry,rx*2,ry*2)}
+  wx.restore();wx.strokeStyle=hl;wx.lineWidth=1.2;wx.beginPath();wx.ellipse(cx,cy-th,rx,ry,0,0,Math.PI*2);wx.stroke()};
+const wdraw=()=>{wx.clearRect(0,0,WW,WH);const cx=WW/2,cy=WH/2,rx=Math.min(WW*.36,WH*.42),ry=rx*.34,th=Math.max(8,rx*.05);
+  const sep=Math.min(1,tp*1.6)*rx*.62;
+  const ys=[cy-sep,cy,cy+sep];
+  const glowG=wx.createRadialGradient(cx,cy,0,cx,cy,rx*1.3);glowG.addColorStop(0,'#ffffff12');glowG.addColorStop(1,'#ffffff00');wx.fillStyle=glowG;wx.fillRect(0,0,WW,WH);
+  /* vias between faces at the last step */
+  const via=Math.max(0,(tp-.78)/.22);
+  disc(cx,ys[2]+th/2,rx,ry,th*.8,'#1a1a19','#0e0e0d',90,false,'#ffffff55');
+  if(via>0){wx.strokeStyle=`rgba(255,255,255,${.55*via})`;wx.lineWidth=1;for(let k=0;k<9;k++){const a=k/9*Math.PI*2+spin,x=cx+Math.cos(a)*rx*.55,y=Math.sin(a)*ry*.55;wx.beginPath();wx.moveTo(x,ys[2]+y-th*.3);wx.lineTo(x,ys[0]+y-th*.3);wx.stroke()}}
+  disc(cx,ys[1]+th/2,rx,ry,th*1.6,'rgba(210,210,205,.16)','rgba(220,220,215,.22)',0,true,'#ffffffaa');
+  disc(cx,ys[0]+th/2,rx,ry,th*.8,'#2b2b29','#141413',120,false,'#ffffffcc');
+  /* labels */
+  const r=wc.getBoundingClientRect(),vr=wc.parentElement.getBoundingClientRect(),show=tp>.08;
+  lbls.forEach((l,k)=>{l.style.left=Math.min(cx+rx*.9,WW-l.offsetWidth-8)+'px';l.style.top=(ys[k]-th*.4)+'px';l.style.opacity=show?'1':'0'})};
+const tloop=()=>{spin+=reduce?0:.0016;const r=tech.getBoundingClientRect(),tot=r.height-innerHeight;tp=Math.min(1,Math.max(0,-r.top/tot));
+  const k=Math.min(4,Math.floor(tp*5));steps.forEach((s,i)=>s.classList.toggle('on',i===k));bars.forEach((b,i)=>b.classList.toggle('on',i===k));
+  hudBar.style.transform=`scaleX(${tp})`;hudN.textContent=`0${k+1} / 05`;wdraw();requestAnimationFrame(tloop)};
+tloop();
+
+/* demo */
+const dc=$('#demoCv'),dx=dc.getContext('2d'),dcap=$('#demoCap');
+const caps2=['Fire a particle: the memory chip starts answering wrong. Titanym keeps answering right.','Update in orbit: a signed update is accepted. A tampered update is refused.','Energy per answer: 244× less than the same model reading from memory.'];
+let dm=0,DW=0,DH=0;
+const dfit=()=>{const r=dc.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);DW=r.width;DH=r.height;dc.width=DW*d;dc.height=DH*d;dx.setTransform(d,0,0,d,0,0)};
+new ResizeObserver(dfit).observe(dc);dfit();
+const chip=(x,y,s,label,bad,t)=>{dx.strokeStyle='#6a6a66';dx.lineWidth=1;dx.strokeRect(x,y,s,s);const n=10,d=s/n;
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++){const on=Math.sin(t*3+i*1.7+j*2.3)>.2;dx.fillStyle=bad&&((i*7+j*3)%11===0)?'#ffffff':on?'#a8a8a4':'#262624';dx.fillRect(x+i*d+3,y+j*d+3,d-6,d-6)}
+  dx.fillStyle='#f4f4f2';dx.font='600 14px Inter,sans-serif';dx.fillText(label,x,y-14)};
+const dframe=ms=>{const t=ms/1000;dx.fillStyle='#050505';dx.fillRect(0,0,DW,DH);const s=Math.min(DW*.26,DH*.5),y=DH*.2;
+  if(dm===0){const ph=t%4,hit=ph>2;chip(DW*.14,y,s,'Weights in memory',hit,t);chip(DW*.86-s,y,s,'Titanym, weights burned in',false,t);
+    if(ph>1.6&&ph<2.3){const k=(ph-1.6)/.7;dx.strokeStyle='#fff';dx.lineWidth=2;dx.beginPath();dx.moveTo(DW*.14+s*.2,0);dx.lineTo(DW*.14+s*.2+(s*.42)*k,(y+s*.4)*k);dx.stroke()}
+    if(hit){dx.fillStyle='#fff';dx.beginPath();dx.arc(DW*.14+s*.62,y+s*.4,6+((ph-2)*18)%20,0,7);dx.strokeStyle='#ffffff88';dx.lineWidth=1;dx.stroke();dx.font='600 14px Inter,sans-serif';dx.fillText('Wrong answer',DW*.14,y+s+30)}
+    dx.fillStyle='#bdbdb8';dx.font='600 14px Inter,sans-serif';dx.fillText('Correct answer',DW*.86-s,y+s+30)}
+  else if(dm===1){chip(DW*.5-s/2,y,s,'Updatable layer',false,t);const ok=(t%4)<2;dx.fillStyle='#f4f4f2';dx.font='600 16px Inter,sans-serif';dx.fillText(ok?'Signed update: accepted':'Tampered update: refused',DW*.5-s/2,y+s+32)}
+  else{const bw=DW*.7,x=DW*.15,k=Math.min(1,(t%5)/1.5);dx.font='600 14px Inter,sans-serif';dx.fillStyle='#f4f4f2';dx.fillText('Energy per answer',x,y);dx.fillStyle='#3a3a38';dx.fillRect(x,y+20,bw*k,22);dx.fillStyle='#f4f4f2';dx.fillRect(x,y+76,Math.max(3,bw/244*k),22);
+    dx.fillStyle='#9a9a96';dx.fillText('Model in memory',x,y+62);dx.fillText('Titanym, burned in: 1/244',x,y+118)}
+  requestAnimationFrame(dframe)};
+requestAnimationFrame(dframe);
+$$('.moments button').forEach(b=>b.addEventListener('click',()=>{dm=+b.dataset.m;dcap.textContent=caps2[dm];$$('.moments button').forEach(o=>o.setAttribute('aria-pressed',o===b?'true':'false'))}));
+
+/* form (mockup) */
+{const f=$('#cform'),st=$('#sent'),sb=$('#csubmit');f.addEventListener('submit',e=>{e.preventDefault();sb.disabled=true;st.textContent='Sending...';
+  fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(r=>{if(r.ok){st.textContent='Message sent. We will be in touch.';f.reset()}else st.textContent='Something went wrong. Please email contact@titanym.com directly.'}).catch(()=>{st.textContent='Something went wrong. Please email contact@titanym.com directly.'}).then(()=>{sb.disabled=false})})}
+
+/* pause off-screen videos */
+const vio=new IntersectionObserver(es=>{for(const e of es){const v=e.target;if(v.closest('.reelv')||v.closest('.stage'))continue;if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}},{threshold:.05});
+$$('.card video,.app video').forEach(v=>vio.observe(v));
+}
+</script>
 </body>
 </html>
