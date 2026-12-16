@@ -310,3 +310,4 @@ async function start() {
 }
 
 start();
+export { WaferView, supportsGL };
